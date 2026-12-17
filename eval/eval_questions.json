@@ -1,0 +1,77 @@
+[
+  {
+    "question": "How many members can join a workspace on the Starter plan for free?",
+    "expected_source": "02_billing_and_plans.md",
+    "expected_answer_contains": ["5"]
+  },
+  {
+    "question": "What roles can a workspace member have?",
+    "expected_source": "01_getting_started.md",
+    "expected_answer_contains": ["Admin", "Editor", "Viewer"]
+  },
+  {
+    "question": "How deep can subtasks be nested?",
+    "expected_source": "01_getting_started.md",
+    "expected_answer_contains": ["3"]
+  },
+  {
+    "question": "What is the discount for paying annually on the Pro plan?",
+    "expected_source": "02_billing_and_plans.md",
+    "expected_answer_contains": ["20%"]
+  },
+  {
+    "question": "How long is workspace data retained after a subscription is cancelled?",
+    "expected_source": "02_billing_and_plans.md",
+    "expected_answer_contains": ["30 days"]
+  },
+  {
+    "question": "What are the four default task statuses?",
+    "expected_source": "03_tasks_and_workflows.md",
+    "expected_answer_contains": ["To Do", "In Progress", "In Review", "Done"]
+  },
+  {
+    "question": "Are recurring tasks available on the free Starter plan?",
+    "expected_source": "03_tasks_and_workflows.md",
+    "expected_answer_contains": ["no", "not available", "Pro and Enterprise"]
+  },
+  {
+    "question": "How many active automation rules can a Pro workspace have per project?",
+    "expected_source": "03_tasks_and_workflows.md",
+    "expected_answer_contains": ["10"]
+  },
+  {
+    "question": "What encryption standard is used for data at rest?",
+    "expected_source": "04_security_and_access.md",
+    "expected_answer_contains": ["AES-256"]
+  },
+  {
+    "question": "After how many days of inactivity does a user session expire by default?",
+    "expected_source": "04_security_and_access.md",
+    "expected_answer_contains": ["14 days"]
+  },
+  {
+    "question": "What is the maximum individual file size for uploads?",
+    "expected_source": "05_troubleshooting.md",
+    "expected_answer_contains": ["250MB"]
+  },
+  {
+    "question": "What should I do if my Slack integration stops working?",
+    "expected_source": "05_troubleshooting.md",
+    "expected_answer_contains": ["Reconnect"]
+  },
+  {
+    "question": "Does Nimbus Cloud support facial recognition login?",
+    "expected_source": null,
+    "expected_answer_contains": ["don't have enough information"]
+  },
+  {
+    "question": "What is the refund policy if I cancel mid-billing-cycle?",
+    "expected_source": "02_billing_and_plans.md",
+    "expected_answer_contains": ["no refund", "does not provide a refund"]
+  },
+  {
+    "question": "Can Enterprise customers pay by wire transfer?",
+    "expected_source": "02_billing_and_plans.md",
+    "expected_answer_contains": ["yes", "wire transfer"]
+  }
+]

@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+*.pyc
+chroma_db/
+eval/eval_results.json
